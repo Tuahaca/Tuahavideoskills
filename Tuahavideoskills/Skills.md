@@ -7,8 +7,7 @@ description: Plan, script, animate, edit and check explainer videos in the style
 
 Twenty skills for making a clear, narrated explainer video. Any AI assistant that can read files and run commands can use them (Claude, Codex, Gemini), and so can a person in any editor.
 
-**Where they come from.** The skills were worked out by studying one video: [Optical illusion explained in Bangla, Ep 199](https://www.youtube.com/watch?v=hVw8uDPWyYQ) by BigganPiC (15:48). The video is about optical illusions. It does not teach editing, so these are observations of how it is made, not its creator's own instructions.
-
+ 
 - **Seen at** gives the moment in the video where you can check a skill. Times can be a few seconds out.
 - **Added** marks advice that is not from the video.
 - Animation times are estimates from frame strips, so treat them as starting values.
