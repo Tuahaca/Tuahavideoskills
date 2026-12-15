@@ -11,6 +11,11 @@ Twenty skills for making a clear, narrated explainer video. Any AI assistant tha
 - **Seen at** gives the moment in the video where you can check a skill. Times can be a few seconds out.
 - **Added** marks advice that is not from the video.
 - Animation times are estimates from frame strips, so treat them as starting values.
+- • Audio hook: An unexpected or snappy sound at the very beginning to stop viewers from scrolling.
+• Alert / notification sound: Chimes, dings, buzzers, or beeps used to signal a key point or warning.
+• Whoosh / transition SFX: Smooth movement sounds used when text pops in or scenes change.
+• Riser / buildup: A rising sound that builds tension right before a reveal or drop.
+• Impact / hit: A sharp or deep sound used to punch up a cut, text pop, or big moment.
 
 Copy the methods, not the channel. Use your own logo, footage, wording and colours.
 
